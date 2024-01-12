@@ -3,40 +3,48 @@
 # Change to the root directory of your GitHub Wiki
 cd /path/to/your/wiki/root
 
-# Start the sidebar file
-echo "### Wiki Sidebar" > _Sidebar.md
+# Start the sidebar HTML file
+echo "<div id='wiki-sidebar'>" > _Sidebar.html
+echo "<h3>Wiki Sidebar</h3>" >> _Sidebar.html
 
-# Function to create a markdown link from a file path
+# Function to create an HTML link from a file path
 make_link() {
     local file=$1
     local name=$(basename "$file" .md)
-    echo "[$name]($name)"
+    echo "<li><a href='$name'>$name</a></li>"
 }
 
 # Process each folder and file
 process_directory() {
     local path=$1
-    local indent=$2
+    local depth=$2
+
+    echo "<ul>" >> _Sidebar.html
 
     # List directories first
     for dir in $(find "$path" -maxdepth 1 -type d | sort); do
         if [ "$dir" != "$path" ]; then
             local dirname=$(basename "$dir")
             # Add the directory name as a section header
-            echo "${indent}- ${dirname}:" >> _Sidebar.md
+            echo "<li><strong>$dirname</strong>" >> _Sidebar.html
             # Process the directory recursively
-            process_directory "$dir" "$indent    "
+            process_directory "$dir" $((depth+1))
+            echo "</li>" >> _Sidebar.html
         fi
     done
 
     # Then list files
     for file in $(find "$path" -maxdepth 1 -type f -name '*.md' -not -name '_Sidebar.md' | sort); do
-        # Create a markdown list item
-        echo "${indent}  - $(make_link "$file")" >> _Sidebar.md
+        # Create an HTML list item
+        echo "$(make_link "$file")" >> _Sidebar.html
     done
+
+    echo "</ul>" >> _Sidebar.html
 }
 
 # Start processing from the root directory
-process_directory "." ""
+process_directory "." 0
 
-echo "Sidebar created."
+echo "</div>" >> _Sidebar.html
+
+echo "HTML Sidebar created."
