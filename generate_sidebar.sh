@@ -11,7 +11,16 @@ make_link() {
     local file=$1
     local name=$(basename "$file" .md)
     local path=$(dirname "$file" | sed 's|^\./||')
-    local link="[$name](${path}/${name})"
+    
+    # Check if the file is in the root directory or a subdirectory
+    if [[ "$path" != "." ]]; then
+        # File is in a subdirectory, exclude the directory from the link
+        local link="[$name]($name)"
+    else
+        # File is in the root directory
+        local link="[$name]($path/$name)"
+    fi
+
     echo "$link"
 }
 

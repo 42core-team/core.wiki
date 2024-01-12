@@ -1,0 +1,12 @@
+- Funktionsnamen anpassen
+- Client mutex variable to check if client is still running its routine
+```
+fun got_json_trigger_function()
+{
+  if (function still running)
+    do_nothing;
+  else
+    run routine with latest json data
+}
+```
+==> inefficient code will lead to "data loss" since you do not get every json but only the newest will be processed

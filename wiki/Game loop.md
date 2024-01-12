@@ -1,0 +1,2 @@
+- wait for tick time
+- initialize to 

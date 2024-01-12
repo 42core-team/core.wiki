@@ -1,0 +1,13 @@
+- Socket-Server kann angefragt werden und liefert immer einen dummy JSON zurück
+- Ist auch im Code drinnen
+- Visualizer hat noch Datentyp Probleme
+
+## Martin
+- beim compilen immer authorization strin gmit reingeben wie bei get_next _line
+- message_receive_hook muss geschrieben werden die immer ausgeführt wird, wenn neue daten da sind
+
+## Sonstiges
+- Deadline: 1,5 nach nächstem Dash -> 4,5 Monate ab heute
+
+## Neue Leute fürs Team
+- Paul wurde angesprochen
