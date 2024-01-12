@@ -17,18 +17,14 @@
 <li><strong>patches</strong>
 <ul>
 <li><a href='0.1.0'>0.1.0</a></li>
-<li><a href='future'>future</a></li>
-<li><a href='ideas'>ideas</a></li>
+<li><a href='future ideas'>future ideas</a></li>
 </ul>
 </li>
 <li><strong>wiki</strong>
 <ul>
 <li><a href='API'>API</a></li>
-<li><a href='Functions'>Functions</a></li>
-<li><a href='(Library'>(Library</a></li>
-<li><a href='C)'>C)</a></li>
-<li><a href='Game'>Game</a></li>
-<li><a href='loop'>loop</a></li>
+<li><a href='Functions (Library C)'>Functions (Library C)</a></li>
+<li><a href='Game loop'>Game loop</a></li>
 <li><strong>actions</strong>
 <ul>
 <li><a href='attack'>attack</a></li>
