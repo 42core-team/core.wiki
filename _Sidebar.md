@@ -36,19 +36,19 @@
 </ul>
 </li>
 <li><a href='API'>API</a></li>
-<li><a href='Concept'>Concept</a></li>
-<li><a href='Contribution_guide'>Contribution_guide</a></li>
 <li><a href='Functions'>Functions</a></li>
 <li><a href='(Library'>(Library</a></li>
 <li><a href='C)'>C)</a></li>
 <li><a href='Game'>Game</a></li>
 <li><a href='loop'>loop</a></li>
+</ul>
+</li>
+<li><a href='Concept'>Concept</a></li>
+<li><a href='Contribution_guide'>Contribution_guide</a></li>
+<li><a href='Home'>Home</a></li>
 <li><a href='README'>README</a></li>
 <li><a href='References'>References</a></li>
 <li><a href='Repos'>Repos</a></li>
 <li><a href='Rules'>Rules</a></li>
-</ul>
-</li>
-<li><a href='Home'>Home</a></li>
 </ul>
 </div>
