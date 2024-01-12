@@ -23,7 +23,7 @@ process_directory() {
         if [ "$dir" != "$path" ]; then
             local dirname=$(basename "$dir")
             # Add the directory name as a section header
-            echo "${indent}${dirname}:" >> _Sidebar.md
+            echo "${indent}- ${dirname}:" >> _Sidebar.md
             # Process the directory recursively
             process_directory "$dir" "$indent    "
         fi
@@ -32,7 +32,7 @@ process_directory() {
     # Then list files
     for file in $(find "$path" -maxdepth 1 -type f -name '*.md' -not -name '_Sidebar.md' | sort); do
         # Create a markdown list item
-        echo "${indent}- $(make_link "$file")" >> _Sidebar.md
+        echo "${indent}  - $(make_link "$file")" >> _Sidebar.md
     done
 }
 
