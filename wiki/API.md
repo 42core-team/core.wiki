@@ -25,7 +25,7 @@ Datatypes:
 			"hp": number,
 			"dmg_core": number,
 			"dmg_unit": number,
-			"dmg_resouce": number,
+			"dmg_resource": number,
 			"max_range": number, //maximal range to attack a unit
 			"min_range": number, //minimal range to target to attack
 			"speed": number,
