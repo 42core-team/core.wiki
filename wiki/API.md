@@ -3,6 +3,14 @@
 Datatypes:
 - number -> ulong/ u64
 
+### Authentication
+Has to be sent once after socket connection
+```json
+{
+   "id": 42 //ID 42 is for spectators, can not be 0
+}
+```
+
 ### Config
 - active stats always in 1/second
 ```json
