@@ -6,20 +6,6 @@
 	- Only talk about things that would otherwise stop the progress of others
 	- Talk about things you don't know how to solve
 
-## Obsidian
-- first clone this repo and open it in obsidian
-- go to settings (bottom left corner)
-- click on gear
-- in the left menu click on community plugins
-- turn on community plugins
-- browse
-- search for git
-- install obsidian git plugin
-- enable it
-- click on options
-- set push interval to 2 min
-- set update interval to 1 min
-
 ## Dev environment
 - Follow steps from:
 https://github.com/Alphacharge/setup_docker_environment

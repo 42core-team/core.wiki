@@ -3,6 +3,11 @@
 Datatypes:
 - number -> ulong/ u64
 
+### Login
+{
+	"id": number
+}
+
 ### Config
 - active stats always in 1/second
 ```json
