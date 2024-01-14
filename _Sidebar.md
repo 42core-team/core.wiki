@@ -20,6 +20,11 @@
 <li><a href='future ideas'>future ideas</a></li>
 </ul>
 </li>
+<li><strong>visualizer</strong>
+<ul>
+<li><a href='concepts'>concepts</a></li>
+</ul>
+</li>
 <li><strong>wiki</strong>
 <ul>
 <li><a href='API'>API</a></li>
