@@ -55,11 +55,11 @@ Datatypes:
 	"resources": [
 		{
 			"id": number,
+			"type_id": number,
 			"value": number,
 			"x": number,
 			"y": number,
 			"hp": number,
-                        "type_id": number,
 		}
 	],
 	"units": [
