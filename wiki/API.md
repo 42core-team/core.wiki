@@ -58,7 +58,8 @@ Datatypes:
 			"value": number,
 			"x": number,
 			"y": number,
-			"hp": number
+			"hp": number,
+                        "type_id": number,
 		}
 	],
 	"units": [
