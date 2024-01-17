@@ -58,10 +58,11 @@ Has to be sent once after socket connection
 	"resources": [
 		{
 			"id": number,
+			"type_id": number,
 			"value": number,
 			"x": number,
 			"y": number,
-			"hp": number
+			"hp": number,
 		}
 	],
 	"units": [
