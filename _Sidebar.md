@@ -21,6 +21,43 @@
 <li><a href='future ideas'>future ideas</a></li>
 </ul>
 </li>
+<li><strong>server</strong>
+<ul>
+<li><strong>protokolle</strong>
+<ul>
+<li><strong>actions</strong>
+<ul>
+</ul>
+</li>
+<li><strong>ansible</strong>
+<ul>
+<li><a href='20240117-ansible'>20240117-ansible</a></li>
+</ul>
+</li>
+<li><strong>batch-api</strong>
+<ul>
+<li><a href='20240117-batch-api'>20240117-batch-api</a></li>
+</ul>
+</li>
+<li><strong>domains</strong>
+<ul>
+<li><a href='20240117-domains'>20240117-domains</a></li>
+</ul>
+</li>
+<li><strong>github-runner</strong>
+<ul>
+<li><a href='20240117-github-runner'>20240117-github-runner</a></li>
+</ul>
+</li>
+<li><strong>k82</strong>
+<ul>
+<li><a href='20240117-k8s'>20240117-k8s</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
 <li><strong>visualizer</strong>
 <ul>
 <li><a href='concepts'>concepts</a></li>

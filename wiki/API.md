@@ -3,10 +3,13 @@
 Datatypes:
 - number -> ulong/ u64
 
-### Login
+### Authentication
+Has to be sent once after socket connection
+```json
 {
-	"id": number
+   "id": 42 //ID 42 is for spectators, can not be 0
 }
+```
 
 ### Config
 - active stats always in 1/second
@@ -30,7 +33,7 @@ Datatypes:
 			"hp": number,
 			"dmg_core": number,
 			"dmg_unit": number,
-			"dmg_resouce": number,
+			"dmg_resource": number,
 			"max_range": number, //maximal range to attack a unit
 			"min_range": number, //minimal range to target to attack
 			"speed": number,
@@ -55,10 +58,11 @@ Datatypes:
 	"resources": [
 		{
 			"id": number,
+			"type_id": number,
 			"value": number,
 			"x": number,
 			"y": number,
-			"hp": number
+			"hp": number,
 		}
 	],
 	"units": [
