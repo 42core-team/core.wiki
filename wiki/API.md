@@ -20,7 +20,7 @@ Has to be sent once after socket connection
 	"idle_income": number, //a value of the currency every team gets per second
 	"core_hp": number,
 	"teams": [
-		{ 
+		{
 			"id": number,
 			"name": string
 		}
@@ -76,7 +76,7 @@ Has to be sent once after socket connection
 		}
 	],
 	"teams": [
-		{ 
+		{
 			"id": number,
 			"balance": number
 		}
@@ -94,15 +94,22 @@ Has to be sent once after socket connection
 			}
 		},
 		{
-			"Travel": {  // travel with x = 0 and y = 0 stops the unit
+			"TravelTo": {  // travel with x = 0 and y = 0 stops the unit
 				"id": number,
 				"x": number,
 				"y": number
 			}
 		},
 		{
-			"Attack": { //also used for collecting ressources 
-				"attacker_id": number, 
+			"TravelDir": {  // travel with x = 0 and y = 0 stops the unit
+				"id": number,
+				"x": number,
+				"y": number
+			}
+		},
+		{
+			"Attack": { //also used for collecting ressources
+				"attacker_id": number,
 				"target_id": number, // if you put yourself as target you stop attacking
 			}
 		}
